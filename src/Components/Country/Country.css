@@ -1,0 +1,18 @@
+.country-container {
+    border: 2px solid tomato;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    text-align: center;
+}
+.country-visited {
+    background-color: bisque;
+    color:black;
+}
+.visited-button {
+    width: 120px;
+}
+.visited-flags-button{
+    background-color: white;
+    color: black;
+}
